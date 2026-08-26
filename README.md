@@ -68,7 +68,7 @@ Install my-project with npm
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/harshaygadekar/VerifyAI.git
+git clone https://github.com/Lavanyakl22/VerifyAI.git
 cd VerifyAI
 
 # 2. Copy env example
